@@ -132,7 +132,7 @@ const CartPage = () => {
       const razorpayOrderId = await response.text();
 
       const options = {
-        key: "rzp_test_LYS8dX2R4QwMie",
+        key: "rzp_test_LqWBBDbgwot5lh",
         amount: subtotal * 100,
         currency: "INR",
         name: "SalesSavvy",
@@ -197,7 +197,7 @@ const CartPage = () => {
       <Header cartCount={totalProducts()} username={username} />
       <div className="cart-container">
         <div className="cart-page">
-          <a href="#" className="back-button">← Shopping Continue</a>
+          <a href="/customerhome" className="back-button">← Shopping Continue</a>
 
           <div className="cart-header">
             <h2>Shopping Cart</h2>
