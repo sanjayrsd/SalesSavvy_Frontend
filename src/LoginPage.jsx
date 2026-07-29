@@ -87,8 +87,9 @@ export default function LoginPage() {
             </button>
           </form>
           <div className="form-footer">
+              <span className="user">New User?  </span>
             <a href="/register" className="form-link">
-              New User? Sign up here
+              Sign up here
             </a>
           </div>
         </div>

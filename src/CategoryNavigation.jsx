@@ -9,12 +9,11 @@ export function CategoryNavigation({ onCategoryClick }) {
   return (
     <nav className="category-navigation">
       <ul className="category-list">
-        {categories.map((category, index) => (
+        {categories.map((category, index) => ( 
           <li
             key={index}
             className="category-item"
-            onClick={() => onCategoryClick(category)} // Trigger the click handler on category click
-          >
+            onClick={() => onCategoryClick(category)}> 
             {category}
           </li>
         ))}

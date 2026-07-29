@@ -61,17 +61,18 @@ button {
   margin-top: 10px;
 }
 
+/*
 button:hover {
   background: #0056b3;
-}
-
+  }
+  
 button:last-child {
   background: #6c757d;
 }
 
 button:last-child:hover {
   background: #5a6268;
-}
+} */
 
 /* Product details */
 .product-details {
