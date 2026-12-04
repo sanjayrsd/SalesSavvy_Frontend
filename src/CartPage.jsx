@@ -30,7 +30,7 @@ const CartPage = () => {
   useEffect(() => {
     const fetchCartItems = async () => {
       try {
-        const response = await fetch("http://localhost:8080/api/cart/items", {
+        const response = await fetch("https://salessavvy-kpmy.onrender.com/api/cart/items", {
           credentials: "include",
         });
         if (!response.ok) throw new Error("Failed to fetch cart items");
@@ -60,7 +60,7 @@ const CartPage = () => {
 
   const handleRemoveItem = async (productId) => {
     try {
-      const response = await fetch("http://localhost:8080/api/cart/delete", {
+      const response = await fetch("https://salessavvy-kpmy.onrender.com/api/cart/delete", {
         method: "DELETE",
         headers: { "Content-Type": "application/json" },
         credentials: "include",
@@ -80,7 +80,7 @@ const CartPage = () => {
         handleRemoveItem(productId);
         return;
       }
-      const response = await fetch("http://localhost:8080/api/cart/update", {
+      const response = await fetch("https://salessavvy-kpmy.onrender.com/api/cart/update", {
         method: "PUT",
         headers: { "Content-Type": "application/json" },
         credentials: "include",
@@ -121,7 +121,7 @@ const CartPage = () => {
         })),
       };
 
-      const response = await fetch("http://localhost:8080/api/payment/create", {
+      const response = await fetch("https://salessavvy-kpmy.onrender.com/api/payment/create", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         credentials: "include",
@@ -140,7 +140,7 @@ const CartPage = () => {
         order_id: razorpayOrderId,
         handler: async function (response) {
           try {
-            const verifyResponse = await fetch("http://localhost:8080/api/payment/verify", {
+            const verifyResponse = await fetch("https://salessavvy-kpmy.onrender.com/api/payment/verify", {
               method: "POST",
               headers: { "Content-Type": "application/json" },
               credentials: "include",
